@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>XIX Corrida de São João Batista</title>
+  <meta name="description" content="Site oficial de divulgação da XIX Corrida de São João Batista. Inscrições abertas para 5KM e 3KM Kids." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <div class="brand">
+        <img class="logo" src="assets/logo.jpg" alt="Logo da XIX Corrida de São João Batista" />
+        <div>
+          <strong>Corrida de São João Batista</strong>
+          <small>27 de Junho de 2026</small>
+        </div>
+      </div>
+      <a class="btn btn-outline" href="#inscricao">Inscrever-se</a>
+    </nav>
+
+    <section class="hero-content">
+      <div class="hero-text">
+        <p class="tag">Inscrições abertas • Taxa R$ 30,00</p>
+        <h1>XIX Corrida de São João Batista</h1>
+        <p class="subtitle">
+          Participe desse grande evento esportivo com percurso de <b>5KM</b> e <b>3KM Kids</b>.
+          Premiação para os 3 primeiros colocados em todas as categorias.
+        </p>
+
+        <div class="hero-cards">
+          <div><strong>27</strong><span>Junho / 2026</span></div>
+          <div><strong>5h</strong><span>Concentração</span></div>
+          <div><strong>5KM</strong><span>Adulto</span></div>
+          <div><strong>3KM</strong><span>Kids</span></div>
+        </div>
+
+        <div class="actions">
+          <a class="btn btn-primary" href="#inscricao">Fazer inscrição pelo WhatsApp</a>
+          <a class="btn btn-light" href="#detalhes">Ver detalhes</a>
+        </div>
+      </div>
+
+      <div class="poster-card">
+        <img src="assets/capa.jpeg" alt="Cartaz da XIX Corrida de São João Batista" />
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section id="detalhes" class="section">
+      <div class="section-title">
+        <span>Informações principais</span>
+        <h2>Detalhes do evento</h2>
+      </div>
+
+      <div class="grid-info">
+        <article class="info-card">
+          <h3>Local</h3>
+          <p>Concentração na Igreja de São João Batista.</p>
+        </article>
+        <article class="info-card">
+          <h3>Horário</h3>
+          <p>Concentração às 5h da manhã.</p>
+        </article>
+        <article class="info-card">
+          <h3>Percurso</h3>
+          <p>5KM para público geral e 3KM Kids.</p>
+        </article>
+        <article class="info-card">
+          <h3>Camisa</h3>
+          <p>Os primeiros 200 inscritos ganham a camisa do evento.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section premium">
+      <div class="section-title">
+        <span>Premiações</span>
+        <h2>Categorias e prêmios</h2>
+      </div>
+
+      <div class="prizes">
+        <div class="prize big">
+          <h3>Geral masculino e feminino</h3>
+          <p>1º lugar: troféu + R$ 400</p>
+          <p>2º lugar: troféu + R$ 300</p>
+          <p>3º lugar: troféu + R$ 200</p>
+        </div>
+        <div class="prize"><h3>Até 14 anos</h3><p>1º, 2º e 3º lugar: troféu + R$ 50</p></div>
+        <div class="prize"><h3>15 a 28 anos</h3><p>1º, 2º e 3º lugar: troféu + R$ 50</p></div>
+        <div class="prize"><h3>29 a 39 anos</h3><p>1º, 2º e 3º lugar: troféu + R$ 50</p></div>
+        <div class="prize"><h3>40 a 49 anos</h3><p>1º, 2º e 3º lugar: troféu + R$ 50</p></div>
+        <div class="prize"><h3>50 a 59 anos</h3><p>1º, 2º e 3º lugar: troféu + R$ 50</p></div>
+        <div class="prize"><h3>60 anos +</h3><p>1º, 2º e 3º lugar: troféu + R$ 50</p></div>
+      </div>
+    </section>
+
+    <section id="inscricao" class="section form-section">
+      <div class="form-box">
+        <div>
+          <span class="tag">Inscrição rápida</span>
+          <h2>Preencha seus dados</h2>
+          <p>
+            Ao clicar em enviar, o site abre o WhatsApp com a mensagem pronta para a organização.
+          </p>
+
+          <div class="pix">
+            <strong>Chave PIX:</strong>
+            <span>9198147-3594 - Nubank</span>
+            <small>Edilson da Silva Silveira</small>
+          </div>
+        </div>
+
+        <form id="formInscricao">
+          <label>Nome completo
+            <input type="text" id="nome" placeholder="Digite seu nome" required />
+          </label>
+
+          <label>Telefone
+            <input type="tel" id="telefone" placeholder="Ex: 9199999-9999" required />
+          </label>
+
+          <label>Idade
+            <input type="number" id="idade" placeholder="Digite sua idade" min="1" required />
+          </label>
+
+          <label>Categoria
+            <select id="categoria" required>
+              <option value="">Selecione</option>
+              <option>5KM - Geral</option>
+              <option>3KM - Kids</option>
+              <option>Até 14 anos</option>
+              <option>15 a 28 anos</option>
+              <option>29 a 39 anos</option>
+              <option>40 a 49 anos</option>
+              <option>50 a 59 anos</option>
+              <option>60 anos +</option>
+            </select>
+          </label>
+
+          <label>Tamanho da camisa
+            <select id="camisa" required>
+              <option value="">Selecione</option>
+              <option>P</option>
+              <option>M</option>
+              <option>G</option>
+              <option>GG</option>
+              <option>Infantil</option>
+            </select>
+          </label>
+
+          <label>Escolha com quem deseja fazer a inscrição
+            <select id="organizador" required>
+              <option value="">Selecione</option>
+              <option value="5591993873644">Prof. Silvim - 9199387-3644</option>
+              <option value="5591992744493">Preta - 9199274-4493</option>
+              <option value="5591982263860">Profª. Keyla - 9198226-3860</option>
+              <option value="5591984730451">Roneilma - 9198473-0451</option>
+            </select>
+          </label>
+
+          <label>Comprovante PIX
+            <select id="comprovante" required>
+              <option value="">Selecione</option>
+              <option>Já realizei o PIX</option>
+              <option>Vou realizar após enviar a inscrição</option>
+            </select>
+          </label>
+
+          <button class="btn btn-primary full" type="submit">Enviar inscrição no WhatsApp</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section gallery">
+      <div class="section-title">
+        <span>Cartaz oficial</span>
+        <h2>Divulgue também nas redes sociais</h2>
+      </div>
+      <img src="assets/detalhes.jpeg" alt="Cartaz com detalhes e premiações da corrida" />
+    </section>
+  </main>
+
+  <a class="whatsapp-float" href="#inscricao" aria-label="Inscrever pelo WhatsApp">💬</a>
+
+  <footer>
+    <p>Realização: Área Pastoral São João Batista</p>
+    <p>Patrocinadores: Prefeitura de Moju, Sococo, Professor Helder, HM e Adriano.DEV.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
